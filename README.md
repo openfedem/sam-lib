@@ -5,7 +5,7 @@
 --->
 
 [![REUSE status](https://api.reuse.software/badge/github.com/openfedem/sam-lib)](https://api.reuse.software/info/github.com/openfedem/sam-lib)
-[![Test status](https://github.com/openfedem/samm-lib/actions/workflows/run_test.yml/badge.svg)](https://github.com/openfedem/sam-lib/actions/workflows/run_test.yml)
+[![Test status](https://github.com/openfedem/sam-lib/actions/workflows/run_test.yml/badge.svg)](https://github.com/openfedem/sam-lib/actions/workflows/run_test.yml)
 
 # The SAM Fortran library
 
@@ -16,13 +16,13 @@ tasks in Finite Element Method solvers, such as the assembly of element matrices
 into their global counterparts, solving global linear systems of equations,
 solving eigenvalue problems, and some other lower-level matrix utilities, etc.
 
-It was established by
+The library was established by
 [Kolbein Bell](https://app.cristin.no/results/show.jsf?id=328216) during the
 1980s and 90s, and has been used in several FE program packages since then.
 
 It is now made available under the
 [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html) license,
-such that programs like FEDEM can still use it in their solvers.
+such that open source projects like FEDEM can still use it in their solvers.
 
 ## Requirements and Setup
 
