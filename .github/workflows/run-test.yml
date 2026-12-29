@@ -25,8 +25,8 @@ jobs:
           git config --global advice.detachedHead false
           git config --global init.defaultBranch main
 
-      - name: Check out source repository
-        uses: actions/checkout@v4
+      - name: Check out source code repository
+        uses: actions/checkout@v6
         with:
           submodules: recursive
 
@@ -43,5 +43,5 @@ jobs:
           PFUNIT=${{ github.workspace }}/pFUnit3
           cmake -B ./build -DCMAKE_BUILD_TYPE=Release -DBUILD_SPR_INTEGER8=OFF
 
-      - name: Build binaries and execute tests
+      - name: Build and execute tests
         run: cmake --build ./build --target check
